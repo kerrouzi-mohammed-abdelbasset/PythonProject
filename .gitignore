@@ -1,0 +1,12 @@
+.buildozer
+__pycache__/
+*.pyc
+.venv/
+bin/
+*.pyo
+build/
+dist/
+*.egg-info/
+venv/
+brick_breacker.spec
+buildozer.spec
